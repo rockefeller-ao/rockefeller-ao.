@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rockefeller – Comércio e Indústria, LDA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme: light dark;
+  --bg:#F4F5F8; --surface:#FFFFFF; --text:#1B2A4A; --muted:#5A6580; --line:#DDE1EA;
+  --gold:#9A7B2C; --head-bg:#1B2A4A; --head-text:#FFFFFF; --head-gold:#C9A84C; --btn-bg:#1B2A4A; --btn-text:#FFFFFF;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#101A30; --surface:#1B2A4A; --text:#F1F2F6; --muted:#AEB6CA; --line:#2E3F66;
+    --gold:#C9A84C; --head-bg:#0B1324; --btn-bg:#C9A84C; --btn-text:#1B2A4A;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#101A30; --surface:#1B2A4A; --text:#F1F2F6; --muted:#AEB6CA; --line:#2E3F66;
+  --gold:#C9A84C; --head-bg:#0B1324; --btn-bg:#C9A84C; --btn-text:#1B2A4A;
+}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'Montserrat',system-ui,sans-serif;font-size:15px;line-height:1.6}
+header{background:var(--head-bg);color:var(--head-text);padding:48px 24px 40px;text-align:center;border-bottom:4px solid var(--head-gold)}
+header h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:clamp(38px,9vw,56px);line-height:1.05;margin:0;letter-spacing:.5px}
+header p{margin:12px auto 0;max-width:34ch;color:var(--head-gold);font-family:'Cormorant Garamond',Georgia,serif;font-size:20px;font-weight:500}
+main{max-width:640px;margin:0 auto;padding:24px 16px 48px}
+section{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:22px 20px;margin-bottom:16px}
+h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;font-weight:700;margin:0 0 12px;color:var(--text)}
+h3{font-size:15px;font-weight:600;margin:0}
+.muted{color:var(--muted)}
+.row{display:flex;flex-direction:column;gap:2px;padding:12px 0;border-top:1px solid var(--line)}
+.row:first-of-type{border-top:0;padding-top:0}
+.row a,.row span.v{color:var(--text);font-weight:500;text-decoration:none;word-break:break-word}
+.row a{border-bottom:1px solid var(--gold)}
+.row a:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.services{list-style:none;margin:0;padding:0}
+.services li{padding:14px 0;border-top:1px solid var(--line)}
+.services li:first-child{border-top:0;padding-top:0}
+.services p{margin:2px 0 0;color:var(--muted)}
+.btn{display:inline-block;margin-top:14px;background:var(--btn-bg);color:var(--btn-text);padding:13px 20px;border-radius:8px;font-weight:600;text-decoration:none}
+.nif{font-family:'Cormorant Garamond',Georgia,serif;font-size:34px;font-weight:700;letter-spacing:1px;color:var(--gold)}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:0 16px 32px}
+
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.gallery button{padding:0;border:0;background:var(--line);border-radius:8px;overflow:hidden;cursor:pointer;aspect-ratio:4/5}
+.gallery button:first-child{grid-column:1/-1;aspect-ratio:4/3}
+.gallery img{width:100%;height:100%;object-fit:cover;display:block}
+.gallery button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+video{width:100%;max-height:70vh;border-radius:8px;background:#000;display:block}
+#lb{position:fixed;inset:0;background:rgba(8,12,22,.94);display:none;align-items:center;justify-content:center;padding:16px;z-index:50}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:100%;border-radius:6px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Rockefeller</h1>
+  <p>Comércio e Indústria, LDA</p>
+</header>
+<main>
+  <section id="contactos">
+    <h2>Contactos</h2>
+    <div class="row"><span class="muted">Telefone</span><a href="tel:+244929088131">(+244) 929 088 131</a></div>
+    <div class="row"><span class="muted">Email</span><a href="mailto:direcao@rockefeller.ao">direcao@rockefeller.ao</a></div>
+    <div class="row"><span class="muted">Sede em Luanda</span><span class="v">Rua Frederico Welwitsch, Torre Maculusso, Piso 11, Distrito Urbano da Ingombota, Luanda</span>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Torre+Maculusso+Luanda" target="_blank" rel="noopener" style="margin-top:6px;align-self:flex-start">Ver no mapa</a></div>
+    <div class="row"><span class="muted">Rockefeller – South Africa</span><span class="v">Parklands North, Cape Town, 7441</span><a href="tel:+27611007228" style="align-self:flex-start">(+27) 61 100 7228</a></div>
+  </section>
+
+  <section id="servicos">
+    <h2>Serviços</h2>
+    <ul class="services">
+      <li><h3>Logística e comércio</h3><p>Gestão logística e comércio de produtos.</p></li>
+      <li><h3>Transporte geral de cargas</h3><p>Camiões, trailers e viaturas refrigeradas.</p></li>
+      <li><h3>Transporte de pessoal profissional</h3><p>Autocarros para os colaboradores da sua empresa.</p></li>
+      <li><h3>Procurement</h3><p>Aquisição e fornecimento de bens e serviços.</p></li>
+    </ul>
+  </section>
+
+  <section id="frota">
+    <h2>Frota e operações</h2>
+    <div class="gallery">
+      <button type="button" aria-label="Ampliar: Camião frigorífico com a marca Rockefeller"><img src="img/frota1.jpg" alt="Camião frigorífico com a marca Rockefeller" loading="lazy"></button>
+      <button type="button" aria-label="Ampliar: Camiões frigoríficos com as portas abertas"><img src="img/frota2.jpg" alt="Camiões frigoríficos com as portas abertas" loading="lazy"></button>
+      <button type="button" aria-label="Ampliar: Camiões frigoríficos Rockefeller"><img src="img/frota3.jpg" alt="Camiões frigoríficos Rockefeller" loading="lazy"></button>
+      <button type="button" aria-label="Ampliar: Camião frigorífico Volkswagen"><img src="img/frota4.jpg" alt="Camião frigorífico Volkswagen" loading="lazy"></button>
+      <button type="button" aria-label="Ampliar: Camião frigorífico carregado"><img src="img/carga1.jpg" alt="Camião frigorífico carregado" loading="lazy"></button>
+      <button type="button" aria-label="Ampliar: Carregamento de caixas num camião frigorífico"><img src="img/carga2.jpg" alt="Carregamento de caixas num camião frigorífico" loading="lazy"></button>
+      <button type="button" aria-label="Ampliar: Interior de um camião frigorífico carregado"><img src="img/carga3.jpg" alt="Interior de um camião frigorífico carregado" loading="lazy"></button>
+      <button type="button" aria-label="Ampliar: Caixas empilhadas no armazém"><img src="img/carga4.jpg" alt="Caixas empilhadas no armazém" loading="lazy"></button>
+    </div>
+  </section>
+
+  <section id="video">
+    <h2>Transporte de pessoal</h2>
+    <video controls playsinline preload="metadata" poster="img/poster.jpg" src="video/autocarros.mp4"></video>
+  </section>
+
+  <section id="dados-fiscais">
+    <h2>Dados fiscais</h2>
+    <div class="row"><span class="muted">Denominação</span><span class="v">Rockefeller – Comércio e Indústria, LDA</span></div>
+    <div class="row"><span class="muted">NIF</span><span class="nif">5002202557</span></div>
+  </section>
+
+  <section id="apresentacao">
+    <h2>Apresentação institucional</h2>
+    <p class="muted" style="margin:0">Peça-nos a apresentação e o portfólio da empresa e enviamos por email.</p>
+    <a class="btn" href="mailto:direcao@rockefeller.ao?subject=Pedido%20da%20apresenta%C3%A7%C3%A3o%20institucional">Pedir apresentação</a>
+  </section>
+</main>
+<footer>© 2026 Rockefeller – Comércio e Indústria, LDA</footer>
+<div id="lb" role="dialog" aria-label="Imagem ampliada"><img alt=""></div>
+<script>
+const lb=document.getElementById('lb'),li=lb.querySelector('img');
+document.querySelectorAll('.gallery button').forEach(b=>b.addEventListener('click',()=>{const i=b.querySelector('img');li.src=i.src;li.alt=i.alt;lb.classList.add('on')}));
+lb.addEventListener('click',()=>lb.classList.remove('on'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
+</script>
+</body>
+</html>
