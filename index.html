@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Rockefeller – Comércio e Indústria, LDA</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
   color-scheme: light dark;
@@ -162,6 +162,15 @@ video {
   .nif { font-size: clamp(26px, 8vw, 34px); }
 }
 
+
+.logo{display:inline-grid;grid-template-columns:auto auto;grid-template-rows:1fr auto;text-align:left;margin:0;font-family:'Montserrat',system-ui,sans-serif;font-weight:400;line-height:1;letter-spacing:0;font-size:clamp(11px,3.4vw,19px);color:var(--head-text)}
+.logo .lr{grid-row:1/3;font-size:6.4em;font-weight:700;line-height:.7;align-self:start}
+.logo .lo{align-self:start;margin-top:.34em;font-size:1.5em;font-weight:700;letter-spacing:.02em}
+.logo .ls{align-self:end;margin-left:.3em;margin-bottom:-.2em;color:var(--head-gold)}
+.og ul{margin:6px 0 0;padding-left:20px;color:var(--muted)}
+.og li{margin:2px 0}
+.gallery.g3{margin-top:16px}
+.gallery.g3 button,.gallery.g3 button:first-child{aspect-ratio:4/3;grid-column:auto}
 </style>
 <script>try{var t=localStorage.getItem('tema');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 </head>
@@ -171,8 +180,11 @@ video {
     <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
     <svg class="sun" viewBox="0 0 24 24" aria-hidden="true" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
   </button>
-  <h1>Rockefeller</h1>
-  <p>Comércio e Indústria, LDA</p>
+  <h1 class="logo" aria-label="Rockefeller, Commerce &amp; Industry - Procurement">
+    <span class="lr" aria-hidden="true">R</span>
+    <span class="lo" aria-hidden="true">OCKEFELLER</span>
+    <span class="ls" aria-hidden="true">Commerce &amp; Industry - Procurement</span>
+  </h1>
 </header>
 <main>
   <section id="contactos">
@@ -185,8 +197,7 @@ video {
   </section>
 
   <section id="oil-gas" class="og">
-    <h2>Oil &amp; Gas e Manpower</h2>
-    <p class="lead">Apoiamos as operações do sector petrolífero em Angola com pessoas, transporte e fornecimento de bens e serviços.</p>
+    <h2>Prestação de Serviços no Sector de Oil &amp; Gas</h2>
     <img class="pic" src="petroleo.jpg" alt="Navio de apoio offshore junto a uma plataforma petrolífera" loading="lazy">
     <h3>Manpower</h3>
     <p>Fornecimento de pessoal técnico e operacional, com recrutamento e gestão de equipas para projectos e operações do sector.</p>
@@ -194,30 +205,42 @@ video {
     <p>Transporte de carga e materiais com frota própria, incluindo viaturas refrigeradas.</p>
     <h3>Procurement</h3>
     <p>Aquisição e fornecimento de bens e serviços para as necessidades das operações.</p>
+    <h3>Fornecimento de equipamentos no sector Oil &amp; Gas</h3>
+    <p>Fornecimento de equipamentos, materiais e consumíveis para as operações do sector, desde a identificação das necessidades e a escolha dos fornecedores até à entrega no local de operação, com atenção à qualidade, à conformidade técnica e aos prazos. É o caso, por exemplo, das <a href="#defensas" style="color:var(--text);border-bottom:1px solid var(--gold);text-decoration:none">defensas pneumáticas marítimas de borracha</a>.</p>
+    <a class="btn" href="mailto:geral@rockefeller.ao?subject=Pedido%20de%20cota%C3%A7%C3%A3o%20-%20Oil%20%26%20Gas">Pedir cotação</a>
   </section>
 
-  <section id="servicos">
-    <h2>Outros serviços</h2>
-    <ul class="services">
-      <li><h3>Logística e comércio</h3><p>Gestão logística e comércio de produtos.</p></li>
-      <li><h3>Transporte geral de cargas</h3><p>Camiões, trailers e viaturas refrigeradas.</p></li>
-    </ul>
+  <section id="procurement" class="og">
+    <h2>Procurement</h2>
+    <p class="lead">O procurement é o processo de identificar, escolher e adquirir, nas melhores condições, os bens e serviços de que uma operação precisa. Apoiamos os nossos clientes em todas as etapas, para que comprem melhor, com menos risco e a tempo.</p>
+    <h3>Identificação de necessidades</h3>
+    <p>Análise do que o cliente precisa (especificações, quantidades e prazos) para definir o que comprar e a que custo.</p>
+    <h3>Selecção de fornecedores</h3>
+    <p>Pesquisa e avaliação de fornecedores, nacionais e internacionais, comparando preço, qualidade, prazos e fiabilidade.</p>
+    <h3>Negociação e compra</h3>
+    <p>Negociação de preços e condições, emissão e acompanhamento das encomendas.</p>
+    <h3>Logística e entrega</h3>
+    <p>Coordenação do transporte e da entrega no local indicado, com acompanhamento até à recepção.</p>
+    <h3>Qualidade e conformidade</h3>
+    <p>Verificação de que os produtos cumprem as especificações pedidas e de que a documentação necessária está em ordem.</p>
+    <h3>Sectores</h3>
+    <p>Comercial, industrial e Oil &amp; Gas.</p>
   </section>
 
-  <section id="frota">
-    <h2>Frota e operações</h2>
-    <div class="gallery">
-      <button type="button" aria-label="Ampliar: Camião frigorífico com a marca Rockefeller"><img src="frota1.jpg" alt="Camião frigorífico com a marca Rockefeller" loading="lazy"></button>
-      <button type="button" aria-label="Ampliar: Camiões frigoríficos com as portas abertas"><img src="frota2.jpg" alt="Camiões frigoríficos com as portas abertas" loading="lazy"></button>
-      <button type="button" aria-label="Ampliar: Camiões frigoríficos Rockefeller"><img src="frota3.jpg" alt="Camiões frigoríficos Rockefeller" loading="lazy"></button>
-      <button type="button" aria-label="Ampliar: Camião frigorífico Volkswagen"><img src="frota4.jpg" alt="Camião frigorífico Volkswagen" loading="lazy"></button>
-      <button type="button" aria-label="Ampliar: Camião frigorífico carregado"><img src="carga1.jpg" alt="Camião frigorífico carregado" loading="lazy"></button>
-      <button type="button" aria-label="Ampliar: Carregamento de caixas num camião frigorífico"><img src="carga2.jpg" alt="Carregamento de caixas num camião frigorífico" loading="lazy"></button>
-      <button type="button" aria-label="Ampliar: Interior de um camião frigorífico carregado"><img src="carga3.jpg" alt="Interior de um camião frigorífico carregado" loading="lazy"></button>
-      <button type="button" aria-label="Ampliar: Caixas empilhadas no armazém"><img src="carga4.jpg" alt="Caixas empilhadas no armazém" loading="lazy"></button>
+  <section id="defensas" class="og">
+    <h2>Defensa pneumática marítima de borracha (Pneumatic Rubber Fenders)</h2>
+    <p class="lead">As defensas pneumáticas de borracha são almofadas flutuantes cheias de ar, usadas para proteger navios, cais e estruturas marítimas durante a acostagem e as operações lado a lado. Prestamos serviços de procurement neste sector: identificamos, escolhemos e fornecemos as defensas certas para cada operação.</p>
+    <div class="gallery g3">
+      <button type="button" aria-label="Ampliar: Defensas pneumáticas de borracha junto a uma barcaça num porto"><img src="defensa1.jpg" alt="Defensas pneumáticas de borracha junto a uma barcaça num porto" loading="lazy"></button>
+      <button type="button" aria-label="Ampliar: Defensa pneumática de borracha com pneus e correntes junto a um cais de betão"><img src="defensa2.jpg" alt="Defensa pneumática de borracha com pneus e correntes junto a um cais de betão" loading="lazy"></button>
+      <button type="button" aria-label="Ampliar: Defensa pneumática de borracha encostada a um cais"><img src="defensa3.jpg" alt="Defensa pneumática de borracha encostada a um cais" loading="lazy"></button>
+      <button type="button" aria-label="Ampliar: Defensas pneumáticas de borracha ao ar livre"><img src="defensa4.jpg" alt="Defensas pneumáticas de borracha ao ar livre" loading="lazy"></button>
     </div>
-    <h3 class="sub">Transporte express de cargas</h3>
-    <p>Transporte rápido de cargas, incluindo produtos refrigerados e congelados.</p>
+  </section>
+
+  <section id="transporte-express">
+    <h2>Transporte Express de Cargas Especializadas</h2>
+    <p class="lead">Prestação de serviços de transporte expresso de cargas em geral, incluindo cargas especiais, industriais, equipamentos, materiais e produtos destinados aos sectores comercial, industrial e Oil &amp; Gas. Garantimos soluções logísticas rápidas, seguras e eficientes, adaptadas às necessidades de cada cliente.</p>
     <div class="vgrid" style="margin-top:8px">
       <img class="pic" style="margin-top:0;aspect-ratio:4/5;object-fit:cover" src="expresso.jpg" alt="Sinalização de estrada numa rota de transporte" loading="lazy">
       <img class="pic" style="margin-top:0;aspect-ratio:4/5;object-fit:cover" src="lundanorte.jpg" alt="Letreiro luminoso «Eu ♥ Lunda Norte» à noite" loading="lazy">
